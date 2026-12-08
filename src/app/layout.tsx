@@ -17,11 +17,11 @@ export const metadata: Metadata = {
     follow: false,
     googleBot: { index: false, follow: false },
   },
-  title: "Marina Ziembar — Sr Frontend Engineer & Creative Technologist",
+  title: "Marina Ziembar — Sr Front-end Engineer & Creative Technologist",
   description:
-    "Desarrolladora frontend con formación en Diseño Gráfico y UX/UI, en Buenos Aires. React, Next.js, TypeScript y Tailwind.",
+    "Desarrolladora front-end con formación en Diseño Gráfico y UX/UI, en Buenos Aires. React, Next.js, TypeScript y Tailwind.",
   openGraph: {
-    title: "Marina Ziembar — Sr Frontend Engineer & Creative Technologist",
+    title: "Marina Ziembar — Sr Front-end Engineer & Creative Technologist",
     description: "Experiencias web pulidas e interactivas, donde el diseño y el código trabajan juntos.",
     locale: "es_AR",
     type: "website",

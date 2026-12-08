@@ -13,8 +13,8 @@ import { uiByLocale, locales, type L, type Locale, type UI } from "@/data/conten
 const STORAGE_KEY = "mz-lang";
 
 const titles: L = {
-  es: "Marina Ziembar — Sr Frontend Engineer & Creative Technologist",
-  en: "Marina Ziembar — Sr Frontend Engineer & Creative Technologist",
+  es: "Marina Ziembar — Sr Front-end Engineer & Creative Technologist",
+  en: "Marina Ziembar — Sr Front-end Engineer & Creative Technologist",
 };
 
 type Ctx = {

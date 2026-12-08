@@ -12,7 +12,7 @@ export const profile = {
   firstName: "Marina",
   nickName: "Maru",
   lastName: "Ziembar",
-  role: ["Sr Frontend Engineer", "& Creative Technologist"],
+  role: ["Sr Front-end Engineer", "& Creative Technologist"],
   location: { es: "Buenos Aires, Argentina", en: "Buenos Aires, Argentina" } as L,
   email: "marinaziembar@gmail.com",
   linkedin: "https://linkedin.com/in/marina-ziembar",
@@ -24,7 +24,7 @@ export const profile = {
 // Roles que rotan en el hero: línea fina + línea regular (como en el CV).
 // Quedan en inglés en ambos idiomas, como en tu CV.
 export const heroLines: [string, string][] = [
-  ["frontend", "engineer"],
+  ["front-end", "engineer"],
   ["creative", "technologist"],
   ["team", "lead"],
 ];
@@ -38,7 +38,7 @@ export const ui = {
     hero: {
       hello: "Hola! Soy",
       intro:
-        "Desarrolladora frontend con formación en Diseño Gráfico y UX/UI. Transformo ideas en experiencias web pulidas e interactivas, donde el diseño y el código trabajan juntos.",
+        "Desarrolladora front-end con formación en Diseño Gráfico y UX/UI. Transformo ideas en experiencias web pulidas e interactivas, donde el diseño y el código trabajan juntos.",
       cta: "Explorá mi trabajo",
     },
     marquee2: ["Diseño", "Código", "Tipografía", "Movimiento", "Composición", "Detalle"],
@@ -56,7 +56,7 @@ export const ui = {
     experience: { title: ["Experiencia", "& Recorrido"] },
     about: {
       title: ["Un poco", "sobre mí"],
-      reel: ["Frontend", "UI/UX", "Diseño gráfico", "Design systems", "Motion", "Accesibilidad", "Mentoría", "& más"],
+      reel: ["Front-end", "UI/UX", "Diseño gráfico", "Design systems", "Motion", "Accesibilidad", "Mentoría", "& más"],
       education: "Educación",
       certifications: "Certificaciones",
       languages: "Idiomas",
@@ -88,7 +88,7 @@ export const ui = {
     hero: {
       hello: "Hi, I'm",
       intro:
-        "Frontend developer with a background in Graphic Design and UX/UI. I turn ideas into polished, interactive web experiences where design and code work together.",
+        "Front-end developer with a background in Graphic Design and UX/UI. I turn ideas into polished, interactive web experiences where design and code work together.",
       cta: "Explore my work",
     },
     marquee2: ["Design", "Code", "Typography", "Motion", "Composition", "Detail"],
@@ -106,7 +106,7 @@ export const ui = {
     experience: { title: ["experience", "& journey"] },
     about: {
       title: ["a bit", "about me"],
-      reel: ["Frontend", "UI/UX", "Graphic design", "Design systems", "Motion", "Accessibility", "Mentoring", "& more"],
+      reel: ["Front-end", "UI/UX", "Graphic design", "Design systems", "Motion", "Accessibility", "Mentoring", "& more"],
       education: "Education",
       certifications: "Certifications",
       languages: "Languages",
@@ -142,12 +142,12 @@ export const uiByLocale: Record<Locale, UI> = ui;
 
 export const about: Record<Locale, string[]> = {
   es: [
-    "Soy Desarrolladora Frontend con formación en Diseño Gráfico y UX/UI. Me apasiona transformar ideas en experiencias web pulidas e interactivas, donde el diseño y el código trabajan en conjunto.",
+    "Soy Desarrolladora Front-end con formación en Diseño Gráfico y UX/UI. Me apasiona transformar ideas en experiencias web pulidas e interactivas, donde el diseño y el código trabajan en conjunto.",
     "Tengo un fuerte criterio visual, especialmente en tipografía, espaciado, composición, jerarquía visual y movimiento. Me interesa no solo cómo funciona una interfaz, sino también cómo se ve y se siente.",
     "Trabajo principalmente con React, Next.js, TypeScript y Tailwind, y cuento con experiencia liderando y mentoreando desarrolladores.",
   ],
   en: [
-    "I'm a Frontend Developer with a background in Graphic Design and UX/UI. I love turning ideas into polished, interactive web experiences where design and code work hand in hand.",
+    "I'm a Front-end Developer with a background in Graphic Design and UX/UI. I love turning ideas into polished, interactive web experiences where design and code work hand in hand.",
     "I have a strong visual eye, especially for typography, spacing, composition, visual hierarchy and motion. I care not only about how an interface works, but also about how it looks and feels.",
     "I work mainly with React, Next.js, TypeScript and Tailwind, and I have experience leading and mentoring developers.",
   ],
@@ -159,7 +159,7 @@ export type SkillGroup = { title: L; items: (string | L)[] };
 export const skillColumns: SkillGroup[][] = [
   [
     {
-      title: { es: "Frontend", en: "Frontend" },
+      title: { es: "Front-end", en: "Front-end" },
       items: ["React", "Next.js", "React Native", "JavaScript (ES6+)", "TypeScript", "TanStack Query", "Redux", "TailwindCSS", "HTML5", "CSS3", "SASS", "jQuery"],
     },
     {
@@ -262,8 +262,8 @@ export const projects: Project[] = [
     linkLabel: { es: "umarket.com.py", en: "umarket.com.py" },
     logo: "/projects/umarket.png",
     details: {
-      es: "Marketplace online de Paraguay, desarrollado en itti. Participé en sentar sus bases desde cero junto al líder técnico y el manager de ingeniería, construyendo un frontend escalable con React, Next.js y TypeScript, pensado para crecer y mantener una experiencia consistente.",
-      en: "An online marketplace in Paraguay, built at itti. I helped lay its foundations from scratch alongside the tech lead and the engineering manager, building a scalable frontend with React, Next.js and TypeScript, designed to grow while keeping a consistent experience.",
+      es: "Marketplace online de Paraguay, desarrollado en itti. Participé en sentar sus bases desde cero junto al líder técnico y el manager de ingeniería, construyendo un front-end escalable con React, Next.js y TypeScript, pensado para crecer y mantener una experiencia consistente.",
+      en: "An online marketplace in Paraguay, built at itti. I helped lay its foundations from scratch alongside the tech lead and the engineering manager, building a scalable front-end with React, Next.js and TypeScript, designed to grow while keeping a consistent experience.",
     },
     seed: 7,
   },
@@ -439,31 +439,31 @@ export const experience: Job[] = [
     period: { es: "Jul 2025 — Dic 2026", en: "Jul 2025 — Dec 2026" },
     bullets: {
       es: [
-        "Desarrollo de soluciones frontend para una plataforma de e-commerce white-label con React, Next.js, TypeScript y Tailwind CSS.",
+        "Desarrollo de soluciones front-end para una plataforma de e-commerce white-label con React, Next.js, TypeScript y Tailwind CSS.",
         "Componentes de UI reutilizables y escalables, enfocados en la consistencia entre múltiples experiencias de e-commerce.",
         "Transformé requerimientos de diseño en interfaces responsivas, pulidas y funcionales.",
-        "Colaboré en patrones y soluciones frontend reutilizables para un entorno multimarca.",
+        "Colaboré en patrones y soluciones front-end reutilizables para un entorno multimarca.",
       ],
       en: [
-        "Built frontend solutions for a white-label e-commerce platform with React, Next.js, TypeScript and Tailwind CSS.",
+        "Built front-end solutions for a white-label e-commerce platform with React, Next.js, TypeScript and Tailwind CSS.",
         "Reusable, scalable UI components focused on consistency across multiple e-commerce experiences.",
         "Turned design requirements into responsive, polished and functional interfaces.",
-        "Contributed to reusable frontend patterns and solutions for a multi-brand environment.",
+        "Contributed to reusable front-end patterns and solutions for a multi-brand environment.",
       ],
     },
   },
   {
     company: "Cliengo",
-    role: { es: "Ssr Frontend Developer", en: "Ssr Frontend Developer" },
+    role: { es: "Ssr Front-end Developer", en: "Ssr Front-end Developer" },
     period: { es: "Ago 2024 — Jul 2025", en: "Aug 2024 — Jul 2025" },
     bullets: {
       es: [
-        "Frontend de un dashboard de gestión de conversaciones potenciado por IA, que centraliza múltiples canales de redes sociales.",
+        "Front-end de un dashboard de gestión de conversaciones potenciado por IA, que centraliza múltiples canales de redes sociales.",
         "Funcionalidades enfocadas en usabilidad, diseño responsivo y presentación clara de la información.",
         "Producto que integra inteligencia artificial y flujos de comunicación con clientes.",
       ],
       en: [
-        "Frontend for an AI-powered conversation management dashboard that centralizes multiple social media channels.",
+        "Front-end for an AI-powered conversation management dashboard that centralizes multiple social media channels.",
         "Features focused on usability, responsive design and clear presentation of information.",
         "A product that combines artificial intelligence with customer communication flows.",
       ],
@@ -471,16 +471,16 @@ export const experience: Job[] = [
   },
   {
     company: "Creativedog",
-    role: { es: "Frontend Coach", en: "Frontend Coach" },
+    role: { es: "Front-end Coach", en: "Front-end Coach" },
     period: { es: "Jun 2024 — Ago 2024", en: "Jun 2024 — Aug 2024" },
     bullets: {
       es: [
-        "Soporte técnico y mentoría al equipo en desarrollo frontend y buenas prácticas.",
+        "Soporte técnico y mentoría al equipo en desarrollo front-end y buenas prácticas.",
         "Capacitaciones internas sobre técnicas de estilizado y calidad de UI.",
         "Investigación de nuevas tecnologías para modernizar el stack de la empresa.",
       ],
       en: [
-        "Technical support and mentoring for the team on frontend development and best practices.",
+        "Technical support and mentoring for the team on front-end development and best practices.",
         "Internal training sessions on styling techniques and UI quality.",
         "Researched new technologies to modernize the company's stack.",
       ],
@@ -505,17 +505,17 @@ export const experience: Job[] = [
   },
   {
     company: "Creativedog",
-    role: { es: "Frontend Developer", en: "Frontend Developer" },
+    role: { es: "Front-end Developer", en: "Front-end Developer" },
     period: { es: "Jul 2020 — Feb 2023", en: "Jul 2020 — Feb 2023" },
     bullets: {
       es: [
         "Sitios web, aplicaciones web y móviles con React, Next.js y React Native.",
-        "Establecí lineamientos de frontend y estructuras de componentes reutilizables.",
+        "Establecí lineamientos de front-end y estructuras de componentes reutilizables.",
         "Proyectos con WordPress utilizando PHP, Laravel y Symfony.",
       ],
       en: [
         "Websites, web apps and mobile apps with React, Next.js and React Native.",
-        "Set frontend guidelines and reusable component structures.",
+        "Set front-end guidelines and reusable component structures.",
         "WordPress projects using PHP, Laravel and Symfony.",
       ],
     },
@@ -527,11 +527,11 @@ export const experience: Job[] = [
     bullets: {
       es: [
         "Curso de 2 meses sobre HTML, CSS y SASS, guiando a los estudiantes hasta un proyecto final.",
-        "Acompañamiento en la aplicación de conceptos de frontend y buenas prácticas de estilizado.",
+        "Acompañamiento en la aplicación de conceptos de front-end y buenas prácticas de estilizado.",
       ],
       en: [
         "2-month course on HTML, CSS and SASS, guiding students through to a final project.",
-        "Helped students apply frontend concepts and styling best practices.",
+        "Helped students apply front-end concepts and styling best practices.",
       ],
     },
   },
@@ -575,7 +575,7 @@ export const certifications: { title: L; place: string; year: string }[] = [
   { title: { es: "Software Quality Testing", en: "Software Quality Testing" }, place: "Digital House", year: "2025" },
   { title: { es: "Digital Product Management", en: "Digital Product Management" }, place: "Digital House", year: "2024" },
   { title: { es: "Liderazgo Estratégico", en: "Strategic Leadership" }, place: "UTN", year: "2023" },
-  { title: { es: "Frontend Avanzado con ReactJs", en: "Advanced Frontend with ReactJS" }, place: "Acámica", year: "2020" },
+  { title: { es: "Front-end Avanzado con ReactJs", en: "Advanced Front-end with ReactJS" }, place: "Acámica", year: "2020" },
   { title: { es: "Diseño UX/UI", en: "UX/UI Design" }, place: "Coderhouse", year: "2020" },
   { title: { es: "Desarrollo Web Full-Stack", en: "Full-Stack Web Development" }, place: "Digital House", year: "2019" },
 ];
