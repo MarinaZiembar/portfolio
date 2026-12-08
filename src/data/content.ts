@@ -435,7 +435,7 @@ export type Job = {
 export const experience: Job[] = [
   {
     company: "itti",
-    role: { es: "Sr Software Engineer", en: "Sr Software Engineer" },
+    role: { es: "Sr Front-end Engineer", en: "Sr Front-end Engineer" },
     period: { es: "Jul 2025 — Dic 2026", en: "Jul 2025 — Dec 2026" },
     bullets: {
       es: [
