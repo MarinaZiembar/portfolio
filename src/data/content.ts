@@ -436,19 +436,19 @@ export const experience: Job[] = [
   {
     company: "itti",
     role: { es: "Sr Software Engineer", en: "Sr Software Engineer" },
-    period: { es: "Jul 2025 — Actualidad", en: "Jul 2025 — Present" },
+    period: { es: "Jul 2025 — Dic 2026", en: "Jul 2025 — Dec 2026" },
     bullets: {
       es: [
         "Desarrollo de soluciones frontend para una plataforma de e-commerce white-label con React, Next.js, TypeScript y Tailwind CSS.",
         "Componentes de UI reutilizables y escalables, enfocados en la consistencia entre múltiples experiencias de e-commerce.",
-        "Transformo requerimientos de diseño en interfaces responsivas, pulidas y funcionales.",
-        "Colaboro en patrones y soluciones frontend reutilizables para un entorno multimarca.",
+        "Transformé requerimientos de diseño en interfaces responsivas, pulidas y funcionales.",
+        "Colaboré en patrones y soluciones frontend reutilizables para un entorno multimarca.",
       ],
       en: [
-        "Building frontend solutions for a white-label e-commerce platform with React, Next.js, TypeScript and Tailwind CSS.",
+        "Built frontend solutions for a white-label e-commerce platform with React, Next.js, TypeScript and Tailwind CSS.",
         "Reusable, scalable UI components focused on consistency across multiple e-commerce experiences.",
-        "Turning design requirements into responsive, polished and functional interfaces.",
-        "Contributing to reusable frontend patterns and solutions for a multi-brand environment.",
+        "Turned design requirements into responsive, polished and functional interfaces.",
+        "Contributed to reusable frontend patterns and solutions for a multi-brand environment.",
       ],
     },
   },
