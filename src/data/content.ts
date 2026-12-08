@@ -506,7 +506,7 @@ export const experience: Job[] = [
   {
     company: "Creativedog",
     role: { es: "Frontend Developer", en: "Frontend Developer" },
-    period: { es: "Jul 2020 — Ago 2024", en: "Jul 2020 — Aug 2024" },
+    period: { es: "Jul 2020 — Feb 2023", en: "Jul 2020 — Feb 2023" },
     bullets: {
       es: [
         "Sitios web, aplicaciones web y móviles con React, Next.js y React Native.",
