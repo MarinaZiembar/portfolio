@@ -373,6 +373,21 @@ export const projects: Project[] = [
     seed: 11,
   },
   {
+    slug: "replay",
+    title: "Replay",
+    period: { es: "2022 — 2026", en: "2022 — 2026" },
+    types: ["websites"],
+    stack: ["react"],
+    href: "https://replay-playground.vercel.app",
+    linkLabel: { es: "replay-playground.vercel.app", en: "replay-playground.vercel.app" },
+    logo: "/projects/replay.png",
+    details: {
+      es: "Un playground para aprender HTML y CSS jugando: escribís código y ves el resultado al instante, acompañado por Aster, una mascota asterisco que reacciona a lo que hacés. Lo creé en 2022 con React y en 2026 lo rediseñé por completo, con foco en la accesibilidad: modales nativos con foco atrapado, navegación por teclado en los editores, contrastes AA y respeto por prefers-reduced-motion. Bilingüe, en español e inglés.",
+      en: "A playground for learning HTML and CSS by playing: you write code and see the result instantly, alongside Aster, an asterisk mascot that reacts to what you do. I built it in 2022 with React and fully redesigned it in 2026 with a focus on accessibility: native modals with focus trapping, keyboard navigation in the editors, AA contrast and support for prefers-reduced-motion. Bilingual, in Spanish and English.",
+    },
+    seed: 31,
+  },
+  {
     slug: "precompra",
     title: "Precompra",
     client: "Creativedog",
