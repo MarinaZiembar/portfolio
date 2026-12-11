@@ -1914,6 +1914,7 @@ main,
   grid-template-rows: repeat(5, 1fr);
   pointer-events: none;
   visibility: hidden;
+  overflow: hidden;
 }
 .ptx.is-covering,
 .ptx.is-revealing,
@@ -1925,7 +1926,7 @@ html.tx-in .ptx {
   pointer-events: auto;
 }
 .ptx__tile {
-  background: var(--c);
+  background: var(--red);
   transform: scale(0);
   border-radius: 50%;
   transition:
@@ -1938,8 +1939,83 @@ html.tx-in .ptx__tile {
   transform: scale(1.04);
   border-radius: 0;
 }
-html.tx-in .ptx__tile {
+/* al descubrir, primero se van las figuras y después el rojo */
+.ptx.is-revealing .ptx__tile {
+  transition-delay: calc(var(--d) + 260ms);
+}
+
+/* figuras flotantes */
+.ptx__f {
+  position: absolute;
+  width: var(--s);
+  height: var(--s);
+  animation: ptxFloat var(--dur) ease-in-out infinite alternate;
+}
+.ptx__shape {
+  display: block;
+  width: 100%;
+  height: 100%;
+  transform: scale(0) rotate(var(--r0));
+  transition: transform 0.6s var(--ease);
+  transition-delay: var(--fd);
+}
+.ptx.is-covering .ptx__shape,
+html.tx-in .ptx__shape {
+  transform: scale(1) rotate(var(--r1));
+}
+.ptx.is-revealing .ptx__shape {
+  transition: transform 0.35s var(--ease-in-out);
+  transition-delay: var(--rd);
+}
+html.tx-in .ptx__tile,
+html.tx-in .ptx__shape {
   transition: none;
+}
+.ptx__shape.is-ink {
+  --fc: var(--ink);
+}
+.ptx__shape.is-paper {
+  --fc: var(--paper);
+}
+.ptx__shape--circle {
+  border-radius: 50%;
+  background: var(--fc);
+}
+.ptx__shape--square {
+  background: var(--fc);
+}
+.ptx__shape--ring {
+  border-radius: 50%;
+  border: calc(var(--s) * 0.16) solid var(--fc);
+}
+.ptx__shape--half {
+  height: 50%;
+  margin-top: 25%;
+  border-radius: 999px 999px 0 0;
+  background: var(--fc);
+}
+.ptx__shape--plus {
+  position: relative;
+}
+.ptx__shape--plus::before,
+.ptx__shape--plus::after {
+  content: "";
+  position: absolute;
+  inset: 37% 0;
+  background: var(--fc);
+}
+.ptx__shape--plus::after {
+  inset: 0 37%;
+}
+@keyframes ptxFloat {
+  from {
+    translate: 0 -1.2vmin;
+    rotate: -4deg;
+  }
+  to {
+    translate: 0 1.2vmin;
+    rotate: 4deg;
+  }
 }
 @media (prefers-reduced-motion: reduce) {
   .ptx {
