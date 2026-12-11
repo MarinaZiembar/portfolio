@@ -1065,8 +1065,14 @@ main,
   border: 6px solid var(--paper);
   box-shadow: 0 14px 30px -12px rgba(17, 17, 17, 0.45);
   transform: scale(0.86) rotate(-8deg);
-  transition: transform 0.9s var(--ease);
+  transition:
+    transform 0.9s var(--ease),
+    scale 0.5s var(--ease);
   pointer-events: none;
+}
+/* hover sutil: solo el círculo del logo crece un poco */
+.card:hover .card__logo {
+  scale: 1.07;
 }
 .slide.is-lead .card__logo {
   transform: scale(1) rotate(0deg);
@@ -1895,5 +1901,48 @@ main,
   .pdetail__meta > div {
     grid-template-columns: 1fr;
     gap: 6px;
+  }
+}
+
+/* ── Transición entre páginas ─────────────── */
+.ptx {
+  position: fixed;
+  inset: 0;
+  z-index: 10000;
+  display: grid;
+  grid-template-columns: repeat(8, 1fr);
+  grid-template-rows: repeat(5, 1fr);
+  pointer-events: none;
+  visibility: hidden;
+}
+.ptx.is-covering,
+.ptx.is-revealing,
+html.tx-in .ptx {
+  visibility: visible;
+}
+.ptx.is-covering,
+html.tx-in .ptx {
+  pointer-events: auto;
+}
+.ptx__tile {
+  background: var(--c);
+  transform: scale(0);
+  border-radius: 50%;
+  transition:
+    transform var(--ptx-dur) var(--ease-in-out),
+    border-radius var(--ptx-dur) var(--ease-in-out);
+  transition-delay: var(--d);
+}
+.ptx.is-covering .ptx__tile,
+html.tx-in .ptx__tile {
+  transform: scale(1.04);
+  border-radius: 0;
+}
+html.tx-in .ptx__tile {
+  transition: none;
+}
+@media (prefers-reduced-motion: reduce) {
+  .ptx {
+    display: none;
   }
 }

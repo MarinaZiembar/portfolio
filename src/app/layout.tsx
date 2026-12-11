@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import { Inter_Tight } from "next/font/google";
 import "./globals.css";
+import PageTransition, { pageTransitionScript } from "@/components/PageTransition";
 
 const sans = Inter_Tight({
   subsets: ["latin"],
@@ -38,8 +39,14 @@ export const viewport: Viewport = {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="es" className={sans.variable}>
-      <body>{children}</body>
+    <html lang="es" className={sans.variable} suppressHydrationWarning>
+      <head>
+        <script dangerouslySetInnerHTML={{ __html: pageTransitionScript }} />
+      </head>
+      <body>
+        {children}
+        <PageTransition />
+      </body>
     </html>
   );
 }
