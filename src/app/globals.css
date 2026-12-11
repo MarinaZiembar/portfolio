@@ -991,15 +991,9 @@ main,
   height: 100%;
   transition: transform 0.9s var(--ease);
 }
-.card:hover .card__art .art {
-  transform: scale(1.04);
-}
 .art__piece {
   transform: rotate(var(--rot));
   transition: transform 0.9s var(--ease);
-}
-.card:hover .art__piece {
-  transform: rotate(var(--spin));
 }
 .card__index {
   position: absolute;
@@ -1074,12 +1068,10 @@ main,
   transition: transform 0.9s var(--ease);
   pointer-events: none;
 }
-.slide.is-lead .card__logo,
-.card:hover .card__logo {
+.slide.is-lead .card__logo {
   transform: scale(1) rotate(0deg);
 }
-.slide.is-lead .card__art .art,
-.card:hover .card__art .art {
+.slide.is-lead .card__art .art {
   opacity: 0.9;
 }
 .card__tags {

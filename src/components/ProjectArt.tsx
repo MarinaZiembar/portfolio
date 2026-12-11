@@ -2,7 +2,7 @@ import type { CSSProperties } from "react";
 
 /**
  * Miniatura generativa: una composición geométrica única por proyecto
- * (determinada por `seed`). Al hacer hover sobre la card, las piezas giran.
+ * (determinada por `seed`). Las piezas giran cuando la card pasa a ser la diapositiva activa del carrusel.
  * Reemplazala por una <Image> cuando tengas capturas reales.
  */
 
